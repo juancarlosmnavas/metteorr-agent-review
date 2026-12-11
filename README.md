@@ -13,7 +13,7 @@ Reads JavaScript, TypeScript and Python in depth, and Go, Java, Kotlin, Swift, D
 
 ## Quick start
 
-1. Create a free account at [Metteorr](https://orbu--orbu-agents-2026.europe-west4.hosted.app/account) and an API key in Guides, API keys.
+1. Create a free account at [Metteorr](https://metteorr.com/account) and an API key in Guides, API keys.
 2. Save it as the `METTEORR_API_KEY` repository secret.
 3. Copy [`examples/metteorr-agents.yml`](examples/metteorr-agents.yml) to `.github/workflows/` and pin this action to a full commit SHA.
 
@@ -40,7 +40,7 @@ Forks do not receive your secrets, so the example skips pull requests from forks
 | Input | Description | Default |
 | --- | --- | --- |
 | `api-key` (required) | Metteorr API key. Keep it in GitHub Actions secrets. |  |
-| `api-url` | Metteorr service origin. | `https://orbu--orbu-agents-2026.europe-west4.hosted.app` |
+| `api-url` | Metteorr service origin. | `https://metteorr.com` |
 | `path` | Repository directory to scan. No project code is executed. | `.` |
 | `baseline-path` | Optional checkout of the PR base for a direct before/after comparison. |  |
 | `project` | Stable project slug. Defaults to owner.repository. |  |

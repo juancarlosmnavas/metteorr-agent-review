@@ -39,7 +39,7 @@ jobs:
         uses: juancarlosmnavas/metteorr-agent-review@a4a884df0c95a9bc42311940f3b31f325540fae4 # pinned published Action
         with:
           api-key: ${{ secrets.METTEORR_API_KEY }}
-          api-url: ${{ vars.METTEORR_API_URL || 'https://orbu--orbu-agents-2026.europe-west4.hosted.app' }}
+          api-url: ${{ vars.METTEORR_API_URL || 'https://metteorr.com' }}
           path: head
           baseline-path: ${{ github.event_name == 'pull_request' && 'base' || '' }}
           locale: es

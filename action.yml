@@ -10,7 +10,7 @@ inputs:
     required: true
   api-url:
     description: Metteorr service origin.
-    default: https://orbu--orbu-agents-2026.europe-west4.hosted.app
+    default: https://metteorr.com
   path:
     description: Repository directory to scan. No project code is executed.
     default: .

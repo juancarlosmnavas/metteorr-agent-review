@@ -14,7 +14,7 @@ try {
     const branch = isPullRequest ? (process.env.GITHUB_HEAD_REF || null) : (process.env.GITHUB_REF_NAME || null);
     const onDefault = !isPullRequest && !!branch && branch === defaultBranch;
     options = {
-        apiKey: key, apiUrl: input('api-url', 'https://orbu--orbu-agents-2026.europe-west4.hosted.app'),
+        apiKey: key, apiUrl: input('api-url', 'https://metteorr.com'),
         project: input('project') || process.env.GITHUB_REPOSITORY || '', path: input('path', '.'), baselinePath: input('baseline-path'),
         locale: input('locale', 'en'), usageContext: input('usage-context', 'business'), analyzer: input('analyzer', 'static'),
         store: input('store', 'false') === 'true', includeTests: input('include-tests', 'false') === 'true',
