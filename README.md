@@ -22,7 +22,7 @@ Reads JavaScript, TypeScript and Python in depth, and Go, Java, Kotlin, Swift, D
   with:
     persist-credentials: false
     path: head
-- uses: juancarlosmnavas/metteorr-agent-review@a4a884df0c95a9bc42311940f3b31f325540fae4
+- uses: juancarlosmnavas/metteorr-agent-review@bbe2c508b8f0b665b41c5dbac81792751050c474
   with:
     api-key: ${{ secrets.METTEORR_API_KEY }}
     path: head

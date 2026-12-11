@@ -36,7 +36,7 @@ jobs:
           path: base
       - name: Review agents
         id: metteorr
-        uses: juancarlosmnavas/metteorr-agent-review@a4a884df0c95a9bc42311940f3b31f325540fae4 # pinned published Action
+        uses: juancarlosmnavas/metteorr-agent-review@bbe2c508b8f0b665b41c5dbac81792751050c474 # pinned published Action
         with:
           api-key: ${{ secrets.METTEORR_API_KEY }}
           api-url: ${{ vars.METTEORR_API_URL || 'https://metteorr.com' }}
